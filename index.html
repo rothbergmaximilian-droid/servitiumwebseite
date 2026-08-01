@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servitium Group | Facility Management & Reinraum-Expertise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            dark: '#0B132B',
+                            navy: '#1C2541',
+                            accent: '#00B4D8',
+                            light: '#F8F9FA',
+                            platinum: '#E0E1DD'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(28, 37, 65, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glow-effect:hover {
+            box-shadow: 0 0 25px rgba(0, 180, 216, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-brand-dark text-gray-200 font-sans antialiased selection:bg-brand-accent selection:text-white">
+
+    <nav class="fixed top-0 w-full z-50 glass-card border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-brand-accent to-blue-600 flex items-center justify-center font-bold text-xl text-white shadow-lg">
+                    S
+                </div>
+                <span class="text-xl font-extrabold tracking-wider text-white">SERVITIUM <span class="text-brand-accent">GROUP</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#about" class="hover:text-brand-accent transition">Über Uns</a>
+                <a href="#services" class="hover:text-brand-accent transition">Leistungen</a>
+                <a href="#references" class="hover:text-brand-accent transition">Referenzen</a>
+                <a href="#careers" class="hover:text-brand-accent transition">Karriere</a>
+                <a href="#calculator" class="hover:text-brand-accent transition">Kalkulator</a>
+            </div>
+            <a href="#calculator" class="hidden sm:inline-block bg-brand-accent hover:bg-cyan-500 text-brand-dark font-bold px-5 py-2.5 rounded-full transition shadow-lg">Angebots-Check</a>
+        </div>
+    </nav>
+
+    <section class="relative min-h-screen flex items-center justify-center pt-24 pb-16 px-6 overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-blue-900/30 via-brand-dark to-brand-dark -z-10"></div>
+        <div class="max-w-5xl mx-auto text-center space-y-8">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-brand-accent/10 text-brand-accent text-xs font-semibold uppercase tracking-widest border border-brand-accent/30">
+                Handwerk 3.0 × KI-Präzision
+            </span>
+            <h1 class="text-4xl md:text-7xl font-extrabold text-white tracking-tight leading-tight">
+                Modernes Facility Management <br><span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-accent to-cyan-200">auf neuem Level</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto">
+                Traditionelles Handwerk in 3. Generation, kombiniert mit digitaler Zeiterfassung, ISO-zertifizierter Reinraumreinigung und lückenloser Qualitätssicherung.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4 pt-4">
+                <a href="#calculator" class="bg-brand-accent hover:bg-cyan-500 text-brand-dark font-bold px-8 py-4 rounded-xl transition shadow-xl text-center">Jetzt Angebot kalkulieren</a>
+                <a href="#services" class="border border-white/20 hover:border-brand-accent text-white px-8 py-4 rounded-xl transition text-center glass-card">Leistungen entdecken</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-6">
+                <span class="text-brand-accent text-sm font-semibold uppercase tracking-wider">Tradition & Innovation</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Maximilian Rothberg & Die Servitium Group</h2>
+                <p class="text-gray-400 leading-relaxed">
+                    Als Familienunternehmen in der 3. Generation verbinden wir echtes Handwerkswissen mit den Technologien von morgen. Unser Anspruch geht weit über klassische Reinigung hinaus: Wir setzen auf KI-gestützte Einsatzplanung und lückenlose Transparenz.
+                </p>
+                <div class="space-y-4 pt-2">
+                    <div class="flex items-start space-x-4">
+                        <div class="w-8 h-8 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mt-1">✓</div>
+                        <div>
+                            <h4 class="text-white font-semibold">Fälschungssichere Mitarbeiter-App</h4>
+                            <p class="text-sm text-gray-400">Transparente Zeiterfassung, PIN-Verifizierung und digitale Audit-Protokolle direkt vor Ort.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <div class="w-8 h-8 rounded-full bg-brand-accent/20 flex items-center justify-center text-brand-accent font-bold mt-1">✓</div>
+                        <div>
+                            <h4 class="text-white font-semibold">Höchste Qualitätsstandards</h4>
+                            <p class="text-sm text-gray-400">Zertifizierte Abläufe nach EU-GMP und ISO 14644 für anspruchsvollste Umgebungen.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-card p-8 rounded-2xl border border-white/10 glow-effect space-y-4">
+                <h3 class="text-xl font-bold text-white">Technologie-Vorsprung</h3>
+                <p class="text-sm text-gray-400">Durch den Einsatz unseres internen Auditsystems garantieren wir Dokumentation in Echtzeit.</p>
+                <div class="p-4 bg-brand-dark/80 rounded-lg border border-white/5 font-mono text-xs text-brand-accent">
+                    [System Check: 100% Audit Validated]<br>
+                    Location verified via App PIN<br>
+                    Quality Score: 99.8% ISO Compliance
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 px-6 bg-brand-navy/30 border-t border-white/5">
+        <div class="max-w-7xl mx-auto space-y-16">
+            <div class="text-center space-y-4 max-w-3xl mx-auto">
+                <span class="text-brand-accent text-sm font-semibold uppercase tracking-wider">Unsere Kernkompetenzen</span>
+                <h2 class="text-3xl md:text-5xl font-bold text-white">Leistungen & Video-Showcases</h2>
+                <p class="text-gray-400">Einblicke in unsere Spezialverfahren und tägliche Praxis vor Ort.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="glass-card rounded-2xl overflow-hidden border border-white/10 glow-effect flex flex-col">
+                    <div class="aspect-video w-full bg-brand-dark">
+                        <iframe src="glasreinigung.html" title="Glas- & Fassadenreinigung" class="w-full h-full border-0" loading="lazy"></iframe>
+                    </div>
+                    <div class="p-6 space-y-2 flex-1">
+                        <h3 class="text-xl font-bold text-white">Glas- & Fassadenreinigung</h3>
+                        <p class="text-sm text-gray-400">Streifenfreie Pflege auch in großen Höhen inklusive schonender Reinstwasser-Technologie.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl overflow-hidden border border-white/10 glow-effect flex flex-col">
+                    <div class="aspect-video w-full bg-brand-dark">
+                        <iframe src="grundreinigung.html" title="Grundreinigung & Versiegelung" class="w-full h-full border-0" loading="lazy"></iframe>
+                    </div>
+                    <div class="p-6 space-y-2 flex-1">
+                        <h3 class="text-xl font-bold text-white">Intensiv- & Grundreinigung</h3>
+                        <p class="text-sm text-gray-400">Tiefenreinigung und langlebige Oberflächenversiegelung für stark beanspruchte Böden.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl overflow-hidden border border-white/10 glow-effect flex flex-col">
+                    <div class="aspect-video w-full bg-brand-dark">
+                        <iframe src="reinraumreinigung.html" title="Reinraumreinigung" class="w-full h-full border-0" loading="lazy"></iframe>
+                    </div>
+                    <div class="p-6 space-y-2 flex-1">
+                        <h3 class="text-xl font-bold text-white">Reinraum- & Hygienebereich</h3>
+                        <p class="text-sm text-gray-400">Spezialisierte Dekontamination nach ISO 14644 & EU-GMP Richtlinien für Pharma & Tech.</p>
+                    </div>
+                </div>
+
+                <div class="glass-card rounded-2xl overflow-hidden border border-white/10 glow-effect flex flex-col">
+                    <div class="aspect-video w-full bg-brand-dark">
+                        <iframe src="unterhaltsreinigung.html" title="Unterhaltsreinigung" class="w-full h-full border-0" loading="lazy"></iframe>
+                    </div>
+                    <div class="p-6 space-y-2 flex-1">
+                        <h3 class="text-xl font-bold text-white">Regelmäßige Unterhaltsreinigung</h3>
+                        <p class="text-sm text-gray-400">Strukturierte Pflegekonzepte und dynamische Tourenplanung für Büros und Gewerbe.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="references" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="text-center space-y-4">
+                <span class="text-brand-accent text-sm font-semibold uppercase tracking-wider">Vertrauen & Netzwerk</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Regionale Expertise</h2>
+            </div>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="glass-card p-6 rounded-xl border border-white/10 text-center space-y-2">
+                    <h3 class="text-brand-accent font-bold text-lg">Berlin</h3>
+                    <p class="text-xs text-gray-400">Großprojekte & Headquarter (z. B. KPMG, Messe Berlin, BVG-Standorte)</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border border-white/10 text-center space-y-2">
+                    <h3 class="text-brand-accent font-bold text-lg">Sachsen</h3>
+                    <p class="text-xs text-gray-400">Halbleiter-Industrie & Hochtechnologie-Standorte</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border border-white/10 text-center space-y-2">
+                    <h3 class="text-brand-accent font-bold text-lg">Sachsen-Anhalt</h3>
+                    <p class="text-xs text-gray-400">Pharmazeutische Produktion & Reinraum-Zentren</p>
+                </div>
+                <div class="glass-card p-6 rounded-xl border border-white/10 text-center space-y-2">
+                    <h3 class="text-brand-accent font-bold text-lg">Brandenburg</h3>
+                    <p class="text-xs text-gray-400">Öffentliche Verwaltung & Bildungsgesellschaften</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="calculator" class="py-24 px-6 bg-brand-navy/50 border-t border-white/5">
+        <div class="max-w-4xl mx-auto glass-card p-8 md:p-12 rounded-3xl border border-brand-accent/20 space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-bold text-white">Schnellkalkulator</h2>
+                <p class="text-gray-400 text-sm">Erhalten Sie eine unverbindliche Orientierung für Ihr Objekt.</p>
+            </div>
+
+            <form id="calcForm" class="space-y-6">
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Objekttyp</label>
+                        <select id="type" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-accent">
+                            <option value="buero">Büro & Gewerbefläche</option>
+                            <option value="reinraum">Reinraum / Pharma (ISO)</option>
+                            <option value="fassade">Fassaden- & Glasfläche</option>
+                            <option value="industrie">Industrie & Halle</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-2">Fläche (ca. m²)</label>
+                        <input type="number" id="sqm" placeholder="z. B. 500" value="250" class="w-full bg-brand-dark border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-accent">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-medium text-gray-300 mb-2">Reinigungs-Turnus</label>
+                    <div class="grid grid-cols-3 gap-4">
+                        <button type="button" onclick="setTurnus(1)" class="turnus-btn border border-white/10 py-3 rounded-xl text-sm font-medium hover:border-brand-accent bg-brand-dark">1x wöchentlich</button>
+                        <button type="button" onclick="setTurnus(3)" class="turnus-btn border border-brand-accent py-3 rounded-xl text-sm font-medium text-brand-accent bg-brand-dark">3x wöchentlich</button>
+                        <button type="button" onclick="setTurnus(5)" class="turnus-btn border border-white/10 py-3 rounded-xl text-sm font-medium hover:border-brand-accent bg-brand-dark">Täglich (5x/W)</button>
+                    </div>
+                </div>
+
+                <div class="p-6 bg-brand-dark/90 rounded-2xl border border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div>
+                        <span class="text-xs text-gray-400 uppercase tracking-wider">Geschätzter Orientierungswert</span>
+                        <div class="text-3xl font-extrabold text-brand-accent"><span id="totalPrice">---</span> € <span class="text-xs font-normal text-gray-400">/ Monat zzgl. MwSt.</span></div>
+                    </div>
+                    <button type="button" onclick="alert('Vielen Dank! Wir schicken Ihnen das detaillierte Angebot zu.')" class="bg-brand-accent hover:bg-cyan-500 text-brand-dark font-bold px-6 py-3 rounded-xl transition w-full sm:w-auto">Angebot anfordern</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <section id="careers" class="py-24 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto space-y-12">
+            <div class="text-center space-y-4">
+                <span class="text-brand-accent text-sm font-semibold uppercase tracking-wider">Wachstum & Karriere</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Werde Teil der Servitium Group</h2>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="glass-card p-6 rounded-2xl border border-white/10 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs text-brand-accent font-semibold">Vollzeit / Teilzeit / Minijob</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Reinigungskraft (m/w/d)</h3>
+                        <p class="text-sm text-gray-400 mt-2">Zuverlässige Unterstützung für moderne Büro- und Industrieobjekte.</p>
+                    </div>
+                    <button class="w-full border border-white/20 hover:border-brand-accent text-white py-2.5 rounded-xl transition text-sm">Jetzt bewerben</button>
+                </div>
+                <div class="glass-card p-6 rounded-2xl border border-white/10 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs text-brand-accent font-semibold">Führungsposition</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Objektleiter / Vorarbeiter</h3>
+                        <p class="text-sm text-gray-400 mt-2">Steuerung der Teams und Qualitätskontrolle via App.</p>
+                    </div>
+                    <button class="w-full border border-white/20 hover:border-brand-accent text-white py-2.5 rounded-xl transition text-sm">Jetzt bewerben</button>
+                </div>
+                <div class="glass-card p-6 rounded-2xl border border-white/10 space-y-4 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs text-brand-accent font-semibold">Management</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Niederlassungsleiter</h3>
+                        <p class="text-sm text-gray-400 mt-2">Verantwortung für regionale Expansion und Großkundenbetreuung.</p>
+                    </div>
+                    <button class="w-full border border-white/20 hover:border-brand-accent text-white py-2.5 rounded-xl transition text-sm">Jetzt bewerben</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-brand-dark py-12 px-6 border-t border-white/10 text-sm text-gray-400">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 pb-8 border-b border-white/5">
+            <div class="space-y-3">
+                <h4 class="text-white font-bold text-base">SERVITIUM GROUP</h4>
+                <p class="text-xs leading-relaxed">Holding-Struktur mit Expansion nach Bayern (München) & Baden-Württemberg (Stuttgart). Gründung der Construction- & Immobiliengesellschaft für Voll-Facility-Management.</p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-bold text-base">Kontakt</h4>
+                <p>Maximilian Rothberg</p>
+                <p>E-Mail: kontakt@servitium-group.de</p>
+            </div>
+            <div class="space-y-2">
+                <h4 class="text-white font-bold text-base">Rechtliches</h4>
+                <p><a href="#" class="hover:text-brand-accent">Impressum</a> | <a href="#" class="hover:text-brand-accent">Datenschutz</a></p>
+                <p class="text-xs text-gray-500">© 2026 Servitium Group. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        let currentTurnus = 3;
+
+        function setTurnus(val) {
+            currentTurnus = val;
+            calculate();
+        }
+
+        function calculate() {
+            const sqm = parseFloat(document.getElementById('sqm').value) || 0;
+            const type = document.getElementById('type').value;
+            
+            let factor = 1.5;
+            if (type === 'reinraum') factor = 4.0;
+            if (type === 'fassade') factor = 2.5;
+            if (type === 'industrie') factor = 1.2;
+
+            const total = Math.round(sqm * factor * (currentTurnus / 2) * 1.2);
+            document.getElementById('totalPrice').innerText = total > 0 ? total.toLocaleString('de-DE') : '---';
+        }
+
+        document.getElementById('sqm').addEventListener('input', calculate);
+        document.getElementById('type').addEventListener('change', calculate);
+        calculate();
+    </script>
+</body>
+</html>
